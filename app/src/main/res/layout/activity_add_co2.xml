@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background_gradient1"
+    tools:context=".AddCo2"
+    android:padding="16dp">
+
+    <!-- Title Text -->
+    <TextView
+        android:id="@+id/textViewSemisterCo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fill all student Details"
+        android:textColor="@android:color/white"
+        android:textSize="25sp"
+        android:layout_marginBottom="24dp"
+        android:gravity="center" />
+
+    <!-- Full Name -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Full Name"
+        android:textColor="@android:color/white"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/et_fullnameco"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="17sp"
+        android:background="@drawable/edittext_background"
+        android:padding="10dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Roll No -->
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Roll No."
+        android:textColor="@android:color/white"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/et_rollnoco"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="17sp"
+        android:background="@drawable/edittext_background"
+        android:padding="10dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Mobile No -->
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mobile No"
+        android:textColor="@android:color/white"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/et_mobilenoco"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="17sp"
+        android:inputType="phone"
+        android:background="@drawable/edittext_background"
+        android:padding="10dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- E-mail -->
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="E-mail"
+        android:textColor="@android:color/white"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/et_emailco"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@android:color/black"
+        android:textSize="17sp"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/edittext_background"
+        android:padding="10dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- File Format Text -->
+    <TextView
+        android:id="@+id/textViewFileFormatCo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Only csv files (.csv) are allowed. All fields are mandatory format (roll no, name, mobile, email)."
+        android:textColor="@android:color/white"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Upload Button -->
+    <Button
+        android:id="@+id/uploadButtonCo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Upload file"
+        android:textColor="#1C7EDE"
+        android:textSize="17sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/white"
+        />
+    <Button
+        android:id="@+id/sampleButtonCo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Download sample file"
+        android:textColor="#1C7EDE"
+        android:textSize="17sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/white"
+        />
+
+    <!-- Add Button -->
+    <Button
+        android:id="@+id/registerButtonCo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add"
+        android:textColor="#1C7EDE"
+        android:textSize="17sp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/white" />
+
+</LinearLayout>

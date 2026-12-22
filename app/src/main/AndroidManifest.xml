@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/NSAMS"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AMS"
+        tools:targetApi="31">
+        <activity
+            android:name=".AbsentMe3"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentMe2"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentMe"
+            android:exported="false" />
+        <activity
+            android:name=".PresentMe3"
+            android:exported="false" />
+        <activity
+            android:name=".PresentMe2"
+            android:exported="false" />
+        <activity
+            android:name=".PresentMe"
+            android:exported="false" />
+        <activity
+            android:name=".TotalMe3"
+            android:exported="false" />
+        <activity
+            android:name=".TotalMe2"
+            android:exported="false" />
+        <activity
+            android:name=".TotalMe"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotUsernameActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AverageMe3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageMe2"
+            android:exported="false" />
+        <activity
+            android:name=".AverageMe"
+            android:exported="false" />
+        <activity
+            android:name=".EditMe3"
+            android:exported="false" />
+        <activity
+            android:name=".EditMe2"
+            android:exported="false" />
+        <activity
+            android:name=".EditMe"
+            android:exported="false" />
+        <activity
+            android:name=".AddMe3"
+            android:exported="false" />
+        <activity
+            android:name=".AddMe2"
+            android:exported="false" />
+        <activity
+            android:name=".AddMe"
+            android:exported="false" />
+        <activity
+            android:name=".ThirdYearMe"
+            android:exported="false" />
+        <activity
+            android:name=".SecondYearMe"
+            android:exported="false" />
+        <activity
+            android:name=".FirstYearMe"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentENTC3"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentENTC2"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentENTC"
+            android:exported="false" />
+        <activity
+            android:name=".PresentENTC3"
+            android:exported="false" />
+        <activity
+            android:name=".PresentENTC2"
+            android:exported="false" />
+        <activity
+            android:name=".PresentENTC"
+            android:exported="false" />
+        <activity
+            android:name=".TotalENTC3"
+            android:exported="false" />
+        <activity
+            android:name=".TotalENTC2"
+            android:exported="false" />
+        <activity
+            android:name=".TotalENTC"
+            android:exported="false" />
+        <activity
+            android:name=".AverageENTC3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageENTC2"
+            android:exported="false" />
+        <activity
+            android:name=".AverageENTC"
+            android:exported="false" />
+        <activity
+            android:name=".EditENTC3"
+            android:exported="false" />
+        <activity
+            android:name=".EditENTC2"
+            android:exported="false" />
+        <activity
+            android:name=".EditENTC"
+            android:exported="false" />
+        <activity
+            android:name=".AddENTC3"
+            android:exported="false" />
+        <activity
+            android:name=".AddENTC2"
+            android:exported="false" />
+        <activity
+            android:name=".AddENTC"
+            android:exported="false" />
+        <activity
+            android:name=".ThirdYearENTC"
+            android:exported="false" />
+        <activity
+            android:name=".SecondYearENTC"
+            android:exported="false" />
+        <activity
+            android:name=".FirstYearENTC"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentEE3"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentEE2"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentEE"
+            android:exported="false" />
+        <activity
+            android:name=".PresentEE3"
+            android:exported="false" />
+        <activity
+            android:name=".PresentEE2"
+            android:exported="false" />
+        <activity
+            android:name=".PresentEE"
+            android:exported="false" />
+        <activity
+            android:name=".TotalEE3"
+            android:exported="false" />
+        <activity
+            android:name=".TotalEE2"
+            android:exported="false" />
+        <activity
+            android:name=".TotalEE"
+            android:exported="false" />
+        <activity
+            android:name=".AverageEE3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageEE2"
+            android:exported="false" />
+        <activity
+            android:name=".AverageEE"
+            android:exported="false" />
+        <activity
+            android:name=".EditEE3"
+            android:exported="false" />
+        <activity
+            android:name=".EditEE2"
+            android:exported="false" />
+        <activity
+            android:name=".EditEE"
+            android:exported="false" />
+        <activity
+            android:name=".AddEE3"
+            android:exported="false" />
+        <activity
+            android:name=".AddEE2"
+            android:exported="false" />
+        <activity
+            android:name=".AddEE"
+            android:exported="false" />
+        <activity
+            android:name=".ThirdYearEE"
+            android:exported="false" />
+        <activity
+            android:name=".SecondYearEE"
+            android:exported="false" />
+        <activity
+            android:name=".FirstYearEE"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentCivil3"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentCivil2"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentCivil"
+            android:exported="false" />
+        <activity
+            android:name=".PresentCivil3"
+            android:exported="false" />
+        <activity
+            android:name=".PresentCivil2"
+            android:exported="false" />
+        <activity
+            android:name=".PresentCivil"
+            android:exported="false" />
+        <activity
+            android:name=".TotalCivil3"
+            android:exported="false" />
+        <activity
+            android:name=".TotalCivil2"
+            android:exported="false" />
+        <activity
+            android:name=".TotalCivil"
+            android:exported="false" />
+        <activity
+            android:name=".EditCivil3"
+            android:exported="false" />
+        <activity
+            android:name=".EditCivil2"
+            android:exported="false" />
+        <activity
+            android:name=".EditCivil"
+            android:exported="false" />
+        <activity
+            android:name=".AddCivil3"
+            android:exported="false" />
+        <activity
+            android:name=".AddCivil2"
+            android:exported="false" />
+        <activity
+            android:name=".AddCivil"
+            android:exported="false" />
+        <activity
+            android:name=".AverageCivil3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageCivil2"
+            android:exported="false" />
+        <activity
+            android:name=".AverageCivil"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentIT2"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentIT3"
+            android:exported="false" />
+        <activity
+            android:name=".PresentIT2"
+            android:exported="false" />
+        <activity
+            android:name=".PresentIT3"
+            android:exported="false" />
+        <activity
+            android:name=".TotalIT2"
+            android:exported="false" />
+        <activity
+            android:name=".TotalIT3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageIT3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageIT2"
+            android:exported="false" />
+        <activity
+            android:name=".EditIT3"
+            android:exported="false" />
+        <activity
+            android:name=".EditIT2"
+            android:exported="false" />
+        <activity
+            android:name=".AddIT3"
+            android:exported="false" />
+        <activity
+            android:name=".AddIT2"
+            android:exported="false" />
+        <activity
+            android:name=".ThirdYearCivil"
+            android:exported="false" />
+        <activity
+            android:name=".SecondYearCivil"
+            android:exported="false" />
+        <activity
+            android:name=".FirstYearCivil"
+            android:exported="false" />
+        <activity
+            android:name=".MechanicalEngineering"
+            android:exported="false" />
+        <activity
+            android:name=".ElectronicsandTelecommunicationEngineering"
+            android:exported="false" />
+        <activity
+            android:name=".ElectricalEngineering"
+            android:exported="false" />
+        <activity
+            android:name=".CivilEngineering"
+            android:exported="false" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentIT"
+            android:exported="false" />
+        <activity
+            android:name=".PresentIT"
+            android:exported="false" />
+        <activity
+            android:name=".TotalIT"
+            android:exported="false" />
+        <activity
+            android:name=".AverageIT"
+            android:exported="false" />
+        <activity
+            android:name=".EditIT"
+            android:exported="false" />
+        <activity
+            android:name=".AddIT"
+            android:exported="false" />
+        <activity
+            android:name=".ThirdYearIT"
+            android:exported="false" />
+        <activity
+            android:name=".SecondYearIT"
+            android:exported="false" />
+        <activity
+            android:name=".FirstYearIT"
+            android:exported="false" />
+        <activity
+            android:name=".InformationTechnology"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentCo3"
+            android:exported="false" />
+        <activity
+            android:name=".PresentCo3"
+            android:exported="false" />
+        <activity
+            android:name=".TotalCo3"
+            android:exported="false" />
+        <activity
+            android:name=".AverageCo3"
+            android:exported="false" />
+        <activity
+            android:name=".EditCo3"
+            android:exported="false" />
+        <activity
+            android:name=".AddCo3"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentCo2"
+            android:exported="false" />
+        <activity
+            android:name=".PresentCo2"
+            android:exported="false" />
+        <activity
+            android:name=".TotalCo2"
+            android:exported="false" />
+        <activity
+            android:name=".AverageCo2"
+            android:exported="false" />
+        <activity
+            android:name=".EditCo2"
+            android:exported="false" />
+        <activity
+            android:name=".AddCo2"
+            android:exported="false" />
+        <activity
+            android:name=".AbsentCo"
+            android:exported="false" />
+        <activity
+            android:name=".PresentCo"
+            android:exported="false" />
+        <activity
+            android:name=".TotalCo"
+            android:exported="false" />
+        <activity
+            android:name=".AverageCo"
+            android:exported="false" />
+        <activity
+            android:name=".EditCo"
+            android:exported="false" />
+        <activity
+            android:name=".AddStudentCo"
+            android:exported="false" />
+        <activity
+            android:name=".FirstSemCo"
+            android:exported="false" />
+        <activity
+            android:name=".ThirdYearCo"
+            android:exported="false" />
+        <activity
+            android:name=".SecondYearCo"
+            android:exported="false" />
+        <activity
+            android:name=".ComputerEngineering"
+            android:exported="false" />
+        <activity
+            android:name=".Home"
+            android:exported="false" />
+        <activity
+            android:name=".Registration"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

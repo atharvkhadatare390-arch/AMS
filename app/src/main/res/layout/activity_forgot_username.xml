@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@drawable/background_gradient1">
+
+    <EditText
+        android:id="@+id/etIdentifier"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Username / Email / Mobile"
+        android:background="@drawable/edittext_border"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnSendOtp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send OTP"
+        android:backgroundTint="#6ABFE9"
+        android:textColor="#093F6F"/>
+
+    <TextView
+        android:id="@+id/tvOtpSent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="#333333"
+        android:layout_marginTop="10dp"/>
+
+    <EditText
+        android:id="@+id/etOtp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter OTP"
+        android:background="@drawable/edittext_border"
+        android:padding="8dp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnVerifyOtp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Verify OTP"
+        android:backgroundTint="#6ABFE9"
+        android:textColor="#093F6F"/>
+
+    <EditText
+        android:id="@+id/etUsernameRecovered"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Your Username"
+        android:inputType="text"
+        android:visibility="gone"
+        android:background="@drawable/edittext_border"
+        android:padding="8dp"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
